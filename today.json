@@ -1,124 +1,34 @@
 {
-  "generated_for": "2026-11-28",
+  "generated_for": "2026-11-29",
   "source": "garmin_calendar",
   "plan_name": "",
   "today": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "level": "green",
     "workouts": [
       {
-        "code": "run",
-        "label": "RUN",
-        "name": "기록 측정 5킬로 (냥코치)",
-        "detail": "8.0KM",
-        "distance_km": 8.0,
+        "code": "rest",
+        "label": "REST",
+        "name": "휴식",
+        "detail": "",
+        "distance_km": null,
         "duration_min": null,
         "pace": null,
         "description": "",
-        "sport": "running",
+        "sport": "",
         "done": false,
-        "source": "garmin_calendar"
+        "source": ""
       }
     ],
-    "kind": "기록 측정 5킬로 (냥코치)",
-    "kind_code": "run",
-    "label": "RUN",
-    "detail": "8.0KM",
-    "distance_km": 8.0,
+    "kind": "휴식",
+    "kind_code": "rest",
+    "label": "REST",
+    "detail": "",
+    "distance_km": null,
     "pace": null,
     "duration_min": null
   },
   "days": [
-    {
-      "date": "2026-11-22",
-      "workouts": [
-        {
-          "code": "base",
-          "label": "BASE RUN",
-          "name": "편한 달리기 2.9킬로 (냥코치)",
-          "detail": "2.9KM",
-          "distance_km": 2.9,
-          "duration_min": null,
-          "done": false,
-          "source": "garmin_calendar"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "workouts": [
-        {
-          "code": "threshold",
-          "label": "THRESHOLD",
-          "name": "역치 1킬로 2회 (냥코치)",
-          "detail": "",
-          "distance_km": null,
-          "duration_min": null,
-          "done": false,
-          "source": "garmin_calendar"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "workouts": [
-        {
-          "code": "base",
-          "label": "BASE RUN",
-          "name": "편한 달리기 2.9킬로 (냥코치)",
-          "detail": "2.9KM",
-          "distance_km": 2.9,
-          "duration_min": null,
-          "done": false,
-          "source": "garmin_calendar"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "workouts": [
-        {
-          "code": "base",
-          "label": "BASE RUN",
-          "name": "편한 달리기 2.9킬로 (냥코치)",
-          "detail": "2.9KM",
-          "distance_km": 2.9,
-          "duration_min": null,
-          "done": false,
-          "source": "garmin_calendar"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "workouts": [
-        {
-          "code": "strength",
-          "label": "STRENGTH",
-          "name": "근력 맨몸 30분 하체·코어 (냥코치)",
-          "detail": "",
-          "distance_km": null,
-          "duration_min": null,
-          "done": false,
-          "source": "garmin_calendar"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "workouts": [
-        {
-          "code": "run",
-          "label": "RUN",
-          "name": "기록 측정 5킬로 (냥코치)",
-          "detail": "8.0KM",
-          "distance_km": 8.0,
-          "duration_min": null,
-          "done": false,
-          "source": "garmin_calendar"
-        }
-      ]
-    },
     {
       "date": "2026-12-01",
       "workouts": [
@@ -140,9 +50,9 @@
         {
           "code": "base",
           "label": "BASE RUN",
-          "name": "편한 달리기 1.9킬로 (냥코치)",
-          "detail": "1.9KM",
-          "distance_km": 1.9,
+          "name": "편한 달리기 1.8킬로 (냥코치)",
+          "detail": "1.8KM",
+          "distance_km": 1.8,
           "duration_min": null,
           "done": false,
           "source": "garmin_calendar"
@@ -185,9 +95,99 @@
         {
           "code": "long",
           "label": "LONG RUN",
-          "name": "장거리 4킬로 (냥코치)",
-          "detail": "4.0KM",
-          "distance_km": 4.0,
+          "name": "장거리 3.8킬로 (냥코치)",
+          "detail": "3.8KM",
+          "distance_km": 3.8,
+          "duration_min": null,
+          "done": false,
+          "source": "garmin_calendar"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "workouts": [
+        {
+          "code": "base",
+          "label": "BASE RUN",
+          "name": "편한 달리기 1.5킬로 (냥코치)",
+          "detail": "1.5KM",
+          "distance_km": 1.5,
+          "duration_min": null,
+          "done": false,
+          "source": "garmin_calendar"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "workouts": [
+        {
+          "code": "threshold",
+          "label": "THRESHOLD",
+          "name": "역치 1킬로 2회 (냥코치)",
+          "detail": "",
+          "distance_km": null,
+          "duration_min": null,
+          "done": false,
+          "source": "garmin_calendar"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "workouts": [
+        {
+          "code": "base",
+          "label": "BASE RUN",
+          "name": "편한 달리기 1.5킬로 (냥코치)",
+          "detail": "1.5KM",
+          "distance_km": 1.5,
+          "duration_min": null,
+          "done": false,
+          "source": "garmin_calendar"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "workouts": [
+        {
+          "code": "interval",
+          "label": "INTERVAL",
+          "name": "인터벌 800미터 3회 (냥코치)",
+          "detail": "",
+          "distance_km": null,
+          "duration_min": null,
+          "done": false,
+          "source": "garmin_calendar"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "workouts": [
+        {
+          "code": "strength",
+          "label": "STRENGTH",
+          "name": "근력 맨몸 30분 하체·코어 (냥코치)",
+          "detail": "",
+          "distance_km": null,
+          "duration_min": null,
+          "done": false,
+          "source": "garmin_calendar"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "workouts": [
+        {
+          "code": "long",
+          "label": "LONG RUN",
+          "name": "장거리 3.3킬로 (냥코치)",
+          "detail": "3.3KM",
+          "distance_km": 3.3,
           "duration_min": null,
           "done": false,
           "source": "garmin_calendar"
@@ -195,5 +195,5 @@
       ]
     }
   ],
-  "days_to": "2026-12-05"
+  "days_to": "2026-12-12"
 }
