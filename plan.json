@@ -1,8 +1,8 @@
 {
-  "generated_for": "2026-11-29",
+  "generated_for": "2026-11-30",
   "today": {
-    "date": "2026-11-29",
-    "weekday": "일",
+    "date": "2026-11-30",
+    "weekday": "월",
     "kind": "휴식",
     "kind_code": "rest",
     "distance_km": 0.0,
@@ -23,7 +23,7 @@
     "first_day": {
       "first_weekday": "일",
       "source": "가민 설정",
-      "read_at": "2026-11-29"
+      "read_at": "2026-11-30"
     },
     "planned_km": 9.2,
     "done_km": 0,
@@ -36,11 +36,11 @@
         "distance_km": 0.0,
         "pace": null,
         "strides": 0,
-        "is_today": true,
+        "is_today": false,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
-        "fixed": false,
+        "fixed": true,
         "recomputed": false
       },
       {
@@ -51,7 +51,7 @@
         "distance_km": 0.0,
         "pace": null,
         "strides": 0,
-        "is_today": false,
+        "is_today": true,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
@@ -206,10 +206,10 @@
     "longest_share": 0.56
   },
   "garmin_prediction": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "5k": "21:42",
-    "10k": "45:13",
-    "half": "1:44:41"
+    "10k": "45:14",
+    "half": "1:44:45"
   },
   "strength": {
     "rounds": 3,
@@ -264,8 +264,8 @@
     ]
   },
   "watch_sync": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "status": "applied",
-    "changes": 6
+    "changes": 0
   }
 }
