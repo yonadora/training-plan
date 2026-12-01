@@ -1,21 +1,21 @@
 {
-  "generated_for": "2026-11-30",
+  "generated_for": "2026-12-01",
   "today": {
-    "date": "2026-11-30",
-    "weekday": "월",
-    "kind": "휴식",
-    "kind_code": "rest",
-    "distance_km": 0.0,
-    "pace": null,
-    "duration_min": null,
+    "date": "2026-12-01",
+    "weekday": "화",
+    "kind": "젖산역치",
+    "kind_code": "threshold",
+    "distance_km": 1.8,
+    "pace": "4:45",
+    "duration_min": 9,
     "level": "green",
     "level_label": "초록",
     "reasons": [
-      "준비도 94"
+      "준비도 65"
     ],
     "garmin_note": null,
-    "done_km": 0,
-    "done": false,
+    "done_km": 5.01,
+    "done": true,
     "strides": 0
   },
   "week": {
@@ -23,10 +23,10 @@
     "first_day": {
       "first_weekday": "일",
       "source": "가민 설정",
-      "read_at": "2026-11-30"
+      "read_at": "2026-12-01"
     },
     "planned_km": 9.2,
-    "done_km": 0,
+    "done_km": 5.0,
     "days": [
       {
         "date": "2026-11-29",
@@ -51,11 +51,11 @@
         "distance_km": 0.0,
         "pace": null,
         "strides": 0,
-        "is_today": true,
+        "is_today": false,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
-        "fixed": false,
+        "fixed": true,
         "recomputed": false
       },
       {
@@ -66,10 +66,10 @@
         "distance_km": 1.8,
         "pace": "4:45",
         "strides": 0,
-        "is_today": false,
-        "done": false,
-        "actual_km": 0,
-        "actual_min": 0,
+        "is_today": true,
+        "done": true,
+        "actual_km": 5.01,
+        "actual_min": 32,
         "fixed": false,
         "recomputed": false
       },
@@ -134,7 +134,7 @@
         "recomputed": false
       }
     ],
-    "actual_min": 0
+    "actual_min": 32
   },
   "goal": {
     "distance_km": 10.0,
@@ -190,9 +190,9 @@
     },
     {
       "start": "2026-11-29",
-      "km": 0,
-      "runs": 0,
-      "avg_pace": null
+      "km": 5.0,
+      "runs": 1,
+      "avg_pace": "6:22"
     }
   ],
   "race_strategy": null,
@@ -206,10 +206,10 @@
     "longest_share": 0.56
   },
   "garmin_prediction": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "5k": "21:42",
-    "10k": "45:14",
-    "half": "1:44:45"
+    "10k": "45:15",
+    "half": "1:44:40"
   },
   "strength": {
     "rounds": 3,
@@ -264,8 +264,8 @@
     ]
   },
   "watch_sync": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "status": "applied",
-    "changes": 0
+    "changes": 1
   }
 }
