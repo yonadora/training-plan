@@ -1,17 +1,17 @@
 {
-  "generated_for": "2026-12-02",
+  "generated_for": "2026-12-03",
   "source": "garmin_calendar",
   "plan_name": "",
   "today": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "level": "green",
     "workouts": [
       {
-        "code": "base",
-        "label": "BASE RUN",
-        "name": "편한 달리기 1.8킬로 (냥코치)",
-        "detail": "1.8KM",
-        "distance_km": 1.8,
+        "code": "interval",
+        "label": "INTERVAL",
+        "name": "인터벌 800미터 3회 (냥코치)",
+        "detail": "",
+        "distance_km": null,
         "duration_min": null,
         "pace": null,
         "description": "",
@@ -20,11 +20,11 @@
         "source": "garmin_calendar"
       }
     ],
-    "kind": "편한 달리기 1.8킬로 (냥코치)",
-    "kind_code": "base",
-    "label": "BASE RUN",
-    "detail": "1.8KM",
-    "distance_km": 1.8,
+    "kind": "인터벌 800미터 3회 (냥코치)",
+    "kind_code": "interval",
+    "label": "INTERVAL",
+    "detail": "",
+    "distance_km": null,
     "pace": null,
     "duration_min": null
   },
