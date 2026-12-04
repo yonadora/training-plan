@@ -1,19 +1,19 @@
 {
-  "generated_for": "2026-12-03",
+  "generated_for": "2026-12-04",
   "today": {
-    "date": "2026-12-03",
-    "weekday": "목",
-    "kind": "인터벌",
-    "kind_code": "interval",
-    "distance_km": 1.8,
-    "pace": "4:16",
-    "duration_min": 8,
+    "date": "2026-12-04",
+    "weekday": "금",
+    "kind": "근력",
+    "kind_code": "strength",
+    "distance_km": 0.0,
+    "pace": null,
+    "duration_min": null,
     "level": "green",
     "level_label": "초록",
     "reasons": [
-      "수면 3.5시간 · 안정시 심박 56 · 준비도 31"
+      "안정시 심박 70 · 준비도 51"
     ],
-    "garmin_note": "가민은 준비도 31으로 낮게 봅니다.",
+    "garmin_note": null,
     "done_km": 0,
     "done": false,
     "strides": 0
@@ -23,7 +23,7 @@
     "first_day": {
       "first_weekday": "일",
       "source": "가민 설정",
-      "read_at": "2026-12-03"
+      "read_at": "2026-12-04"
     },
     "planned_km": 9.2,
     "done_km": 8.0,
@@ -96,11 +96,11 @@
         "distance_km": 1.8,
         "pace": "4:16",
         "strides": 0,
-        "is_today": true,
+        "is_today": false,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
-        "fixed": false,
+        "fixed": true,
         "recomputed": false
       },
       {
@@ -111,7 +111,7 @@
         "distance_km": 0.0,
         "pace": null,
         "strides": 0,
-        "is_today": false,
+        "is_today": true,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
@@ -206,10 +206,10 @@
     "longest_share": 0.56
   },
   "garmin_prediction": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "5k": "21:43",
-    "10k": "45:18",
-    "half": "1:45:24"
+    "10k": "45:19",
+    "half": "1:45:30"
   },
   "strength": {
     "rounds": 3,
@@ -264,7 +264,7 @@
     ]
   },
   "watch_sync": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "status": "applied",
     "changes": 1
   }
