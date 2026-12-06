@@ -1,17 +1,17 @@
 {
-  "generated_for": "2026-12-04",
+  "generated_for": "2026-12-06",
   "today": {
-    "date": "2026-12-04",
-    "weekday": "금",
-    "kind": "근력",
-    "kind_code": "strength",
-    "distance_km": 0.0,
-    "pace": null,
-    "duration_min": null,
+    "date": "2026-12-06",
+    "weekday": "일",
+    "kind": "편한 조깅",
+    "kind_code": "easy",
+    "distance_km": 1.5,
+    "pace": "5:36",
+    "duration_min": 8,
     "level": "green",
     "level_label": "초록",
     "reasons": [
-      "안정시 심박 70 · 준비도 51"
+      "안정시 심박 72 · 준비도 88"
     ],
     "garmin_note": null,
     "done_km": 0,
@@ -19,32 +19,32 @@
     "strides": 0
   },
   "week": {
-    "start": "2026-11-29",
+    "start": "2026-12-06",
     "first_day": {
       "first_weekday": "일",
       "source": "가민 설정",
-      "read_at": "2026-12-04"
+      "read_at": "2026-12-06"
     },
-    "planned_km": 9.2,
-    "done_km": 8.0,
+    "planned_km": 9.3,
+    "done_km": 0,
     "days": [
       {
-        "date": "2026-11-29",
+        "date": "2026-12-06",
         "weekday": "일",
-        "kind": "휴식",
-        "kind_code": "rest",
-        "distance_km": 0.0,
-        "pace": null,
+        "kind": "편한 조깅",
+        "kind_code": "easy",
+        "distance_km": 1.5,
+        "pace": "5:36",
         "strides": 0,
-        "is_today": false,
+        "is_today": true,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
-        "fixed": true,
+        "fixed": false,
         "recomputed": false
       },
       {
-        "date": "2026-11-30",
+        "date": "2026-12-07",
         "weekday": "월",
         "kind": "휴식",
         "kind_code": "rest",
@@ -55,63 +55,18 @@
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
-        "fixed": true,
+        "fixed": false,
         "recomputed": false
       },
       {
-        "date": "2026-12-01",
+        "date": "2026-12-08",
         "weekday": "화",
         "kind": "젖산역치",
         "kind_code": "threshold",
-        "distance_km": 1.8,
+        "distance_km": 1.5,
         "pace": "4:45",
         "strides": 0,
         "is_today": false,
-        "done": true,
-        "actual_km": 5.01,
-        "actual_min": 32,
-        "fixed": true,
-        "recomputed": false
-      },
-      {
-        "date": "2026-12-02",
-        "weekday": "수",
-        "kind": "편한 조깅",
-        "kind_code": "easy",
-        "distance_km": 1.8,
-        "pace": "5:36",
-        "strides": 0,
-        "is_today": false,
-        "done": true,
-        "actual_km": 3.01,
-        "actual_min": 18,
-        "fixed": true,
-        "recomputed": false
-      },
-      {
-        "date": "2026-12-03",
-        "weekday": "목",
-        "kind": "인터벌",
-        "kind_code": "interval",
-        "distance_km": 1.8,
-        "pace": "4:16",
-        "strides": 0,
-        "is_today": false,
-        "done": false,
-        "actual_km": 0,
-        "actual_min": 0,
-        "fixed": true,
-        "recomputed": false
-      },
-      {
-        "date": "2026-12-04",
-        "weekday": "금",
-        "kind": "근력",
-        "kind_code": "strength",
-        "distance_km": 0.0,
-        "pace": null,
-        "strides": 0,
-        "is_today": true,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
@@ -119,11 +74,56 @@
         "recomputed": false
       },
       {
-        "date": "2026-12-05",
+        "date": "2026-12-09",
+        "weekday": "수",
+        "kind": "편한 조깅",
+        "kind_code": "easy",
+        "distance_km": 1.5,
+        "pace": "5:36",
+        "strides": 0,
+        "is_today": false,
+        "done": false,
+        "actual_km": 0,
+        "actual_min": 0,
+        "fixed": false,
+        "recomputed": false
+      },
+      {
+        "date": "2026-12-10",
+        "weekday": "목",
+        "kind": "인터벌",
+        "kind_code": "interval",
+        "distance_km": 1.5,
+        "pace": "4:16",
+        "strides": 0,
+        "is_today": false,
+        "done": false,
+        "actual_km": 0,
+        "actual_min": 0,
+        "fixed": false,
+        "recomputed": false
+      },
+      {
+        "date": "2026-12-11",
+        "weekday": "금",
+        "kind": "근력",
+        "kind_code": "strength",
+        "distance_km": 0.0,
+        "pace": null,
+        "strides": 0,
+        "is_today": false,
+        "done": false,
+        "actual_km": 0,
+        "actual_min": 0,
+        "fixed": false,
+        "recomputed": false
+      },
+      {
+        "date": "2026-12-12",
         "weekday": "토",
         "kind": "롱런",
         "kind_code": "long",
-        "distance_km": 3.8,
+        "distance_km": 3.3,
         "pace": "5:36",
         "strides": 0,
         "is_today": false,
@@ -134,7 +134,7 @@
         "recomputed": false
       }
     ],
-    "actual_min": 50
+    "actual_min": 0
   },
   "goal": {
     "distance_km": 10.0,
@@ -146,12 +146,6 @@
     "note": "대회·기록 측정이 3번 모이고 8주 넘게 쌓이면 도달 시점을 계산합니다. 현재 2번."
   },
   "history": [
-    {
-      "start": "2026-10-11",
-      "km": 20.7,
-      "runs": 3,
-      "avg_pace": "6:07"
-    },
     {
       "start": "2026-10-18",
       "km": 32.6,
@@ -193,6 +187,12 @@
       "km": 8.0,
       "runs": 2,
       "avg_pace": "6:11"
+    },
+    {
+      "start": "2026-12-06",
+      "km": 0,
+      "runs": 0,
+      "avg_pace": null
     }
   ],
   "race_strategy": null,
@@ -206,10 +206,10 @@
     "longest_share": 0.56
   },
   "garmin_prediction": {
-    "date": "2026-12-04",
-    "5k": "21:43",
-    "10k": "45:19",
-    "half": "1:45:30"
+    "date": "2026-12-06",
+    "5k": "21:45",
+    "10k": "45:24",
+    "half": "1:46:21"
   },
   "strength": {
     "rounds": 3,
@@ -264,8 +264,8 @@
     ]
   },
   "watch_sync": {
-    "date": "2026-12-04",
+    "date": "2026-12-06",
     "status": "applied",
-    "changes": 1
+    "changes": 3
   }
 }
