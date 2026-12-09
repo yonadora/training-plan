@@ -1,17 +1,17 @@
 {
-  "generated_for": "2026-12-08",
+  "generated_for": "2026-12-09",
   "today": {
-    "date": "2026-12-08",
-    "weekday": "화",
-    "kind": "젖산역치",
-    "kind_code": "threshold",
+    "date": "2026-12-09",
+    "weekday": "수",
+    "kind": "편한 조깅",
+    "kind_code": "easy",
     "distance_km": 1.5,
-    "pace": "4:45",
-    "duration_min": 7,
+    "pace": "5:36",
+    "duration_min": 8,
     "level": "green",
     "level_label": "초록",
     "reasons": [
-      "수면 5.6시간 · 안정시 심박 56 · 준비도 72"
+      "오늘 지표 없음 — 판정 없이 예정대로"
     ],
     "garmin_note": null,
     "done_km": 0,
@@ -23,7 +23,7 @@
     "first_day": {
       "first_weekday": "일",
       "source": "가민 설정",
-      "read_at": "2026-12-08"
+      "read_at": "2026-12-09"
     },
     "planned_km": 9.3,
     "done_km": 0,
@@ -66,11 +66,11 @@
         "distance_km": 1.5,
         "pace": "4:45",
         "strides": 0,
-        "is_today": true,
+        "is_today": false,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
-        "fixed": false,
+        "fixed": true,
         "recomputed": false
       },
       {
@@ -81,7 +81,7 @@
         "distance_km": 1.5,
         "pace": "5:36",
         "strides": 0,
-        "is_today": false,
+        "is_today": true,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
@@ -91,10 +91,10 @@
       {
         "date": "2026-12-10",
         "weekday": "목",
-        "kind": "인터벌",
-        "kind_code": "interval",
+        "kind": "편한 조깅",
+        "kind_code": "easy",
         "distance_km": 1.5,
-        "pace": "4:16",
+        "pace": "5:36",
         "strides": 0,
         "is_today": false,
         "done": false,
@@ -121,8 +121,8 @@
       {
         "date": "2026-12-12",
         "weekday": "토",
-        "kind": "롱런",
-        "kind_code": "long",
+        "kind": "편한 조깅",
+        "kind_code": "easy",
         "distance_km": 3.3,
         "pace": "5:36",
         "strides": 0,
@@ -264,8 +264,8 @@
     ]
   },
   "watch_sync": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "status": "applied",
-    "changes": 1
+    "changes": 3
   }
 }
