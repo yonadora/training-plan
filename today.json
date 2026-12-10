@@ -1,17 +1,17 @@
 {
-  "generated_for": "2026-12-09",
+  "generated_for": "2026-12-10",
   "source": "garmin_calendar",
   "plan_name": "",
   "today": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "level": "green",
     "workouts": [
       {
-        "code": "base",
-        "label": "BASE RUN",
-        "name": "편한 달리기 1.5킬로 (냥코치)",
-        "detail": "1.5KM",
-        "distance_km": 1.5,
+        "code": "interval",
+        "label": "INTERVAL",
+        "name": "인터벌 800미터 3회 (냥코치)",
+        "detail": "",
+        "distance_km": null,
         "duration_min": null,
         "pace": null,
         "description": "",
@@ -20,11 +20,11 @@
         "source": "garmin_calendar"
       }
     ],
-    "kind": "편한 달리기 1.5킬로 (냥코치)",
-    "kind_code": "base",
-    "label": "BASE RUN",
-    "detail": "1.5KM",
-    "distance_km": 1.5,
+    "kind": "인터벌 800미터 3회 (냥코치)",
+    "kind_code": "interval",
+    "label": "INTERVAL",
+    "detail": "",
+    "distance_km": null,
     "pace": null,
     "duration_min": null
   },
@@ -38,21 +38,6 @@
           "name": "편한 달리기 1.5킬로 (냥코치)",
           "detail": "1.5KM",
           "distance_km": 1.5,
-          "duration_min": null,
-          "done": false,
-          "source": "garmin_calendar"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-08",
-      "workouts": [
-        {
-          "code": "threshold",
-          "label": "THRESHOLD",
-          "name": "역치 1킬로 2회 (냥코치)",
-          "detail": "",
-          "distance_km": null,
           "duration_min": null,
           "done": false,
           "source": "garmin_calendar"
@@ -78,11 +63,11 @@
       "date": "2026-12-10",
       "workouts": [
         {
-          "code": "base",
-          "label": "BASE RUN",
-          "name": "편한 달리기 1.5킬로 (냥코치)",
-          "detail": "1.5KM",
-          "distance_km": 1.5,
+          "code": "interval",
+          "label": "INTERVAL",
+          "name": "인터벌 800미터 3회 (냥코치)",
+          "detail": "",
+          "distance_km": null,
           "duration_min": null,
           "done": false,
           "source": "garmin_calendar"
@@ -108,9 +93,9 @@
       "date": "2026-12-12",
       "workouts": [
         {
-          "code": "base",
-          "label": "BASE RUN",
-          "name": "편한 달리기 3.3킬로 (냥코치)",
+          "code": "long",
+          "label": "LONG RUN",
+          "name": "장거리 3.3킬로 (냥코치)",
           "detail": "3.3KM",
           "distance_km": 3.3,
           "duration_min": null,
