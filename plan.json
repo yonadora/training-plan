@@ -1,17 +1,17 @@
 {
-  "generated_for": "2026-12-18",
+  "generated_for": "2026-12-19",
   "today": {
-    "date": "2026-12-18",
-    "weekday": "금",
-    "kind": "근력",
-    "kind_code": "strength",
-    "distance_km": 0.0,
-    "pace": null,
-    "duration_min": null,
+    "date": "2026-12-19",
+    "weekday": "토",
+    "kind": "롱런",
+    "kind_code": "long",
+    "distance_km": 3.3,
+    "pace": "5:36",
+    "duration_min": 18,
     "level": "green",
     "level_label": "초록",
     "reasons": [
-      "오늘 지표 없음 — 판정 없이 예정대로"
+      "준비도 94"
     ],
     "garmin_note": null,
     "done_km": 0,
@@ -23,7 +23,7 @@
     "first_day": {
       "first_weekday": "일",
       "source": "가민 설정",
-      "read_at": "2026-12-18"
+      "read_at": "2026-12-19"
     },
     "planned_km": 9.3,
     "done_km": 0,
@@ -111,11 +111,11 @@
         "distance_km": 0.0,
         "pace": null,
         "strides": 0,
-        "is_today": true,
+        "is_today": false,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
-        "fixed": false,
+        "fixed": true,
         "recomputed": false
       },
       {
@@ -126,7 +126,7 @@
         "distance_km": 3.3,
         "pace": "5:36",
         "strides": 0,
-        "is_today": false,
+        "is_today": true,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
@@ -206,10 +206,10 @@
     "longest_share": 0.48
   },
   "garmin_prediction": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "5k": "21:50",
-    "10k": "45:42",
-    "half": "1:47:44"
+    "10k": "45:44",
+    "half": "1:47:49"
   },
   "strength": {
     "rounds": 3,
@@ -264,8 +264,8 @@
     ]
   },
   "watch_sync": {
-    "date": "2026-12-18",
+    "date": "2026-12-19",
     "status": "applied",
-    "changes": 4
+    "changes": 1
   }
 }
