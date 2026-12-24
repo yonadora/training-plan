@@ -1,8 +1,8 @@
 {
-  "generated_for": "2026-12-23",
+  "generated_for": "2026-12-24",
   "today": {
-    "date": "2026-12-23",
-    "weekday": "수",
+    "date": "2026-12-24",
+    "weekday": "목",
     "kind": "편한 조깅",
     "kind_code": "easy",
     "distance_km": 1.5,
@@ -11,7 +11,7 @@
     "level": "green",
     "level_label": "초록",
     "reasons": [
-      "안정시 심박 68 · 준비도 75"
+      "준비도 80"
     ],
     "garmin_note": null,
     "done_km": 0,
@@ -23,7 +23,7 @@
     "first_day": {
       "first_weekday": "일",
       "source": "가민 설정",
-      "read_at": "2026-12-23"
+      "read_at": "2026-12-24"
     },
     "planned_km": 28.6,
     "done_km": 8.6,
@@ -81,11 +81,11 @@
         "distance_km": 1.5,
         "pace": "5:36",
         "strides": 0,
-        "is_today": true,
+        "is_today": false,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
-        "fixed": false,
+        "fixed": true,
         "recomputed": false
       },
       {
@@ -96,7 +96,7 @@
         "distance_km": 1.5,
         "pace": "5:36",
         "strides": 0,
-        "is_today": false,
+        "is_today": true,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
@@ -197,7 +197,7 @@
   ],
   "race_strategy": {
     "date": "2026-12-26",
-    "days_left": 3,
+    "days_left": 2,
     "distance_km": 21.0975,
     "target": "1:44:47",
     "predicted": "1:46:53",
@@ -229,10 +229,10 @@
     "longest_share": 0.48
   },
   "garmin_prediction": {
-    "date": "2026-12-23",
-    "5k": "21:52",
-    "10k": "45:50",
-    "half": "1:48:05"
+    "date": "2026-12-24",
+    "5k": "21:53",
+    "10k": "45:52",
+    "half": "1:48:12"
   },
   "strength": {
     "rounds": 3,
@@ -287,8 +287,8 @@
     ]
   },
   "watch_sync": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "status": "applied",
-    "changes": 1
+    "changes": 5
   }
 }
