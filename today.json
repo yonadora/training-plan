@@ -1,30 +1,30 @@
 {
-  "generated_for": "2026-12-25",
+  "generated_for": "2026-12-26",
   "source": "garmin_calendar",
   "plan_name": "",
   "today": {
-    "date": "2026-12-25",
-    "level": "yellow",
+    "date": "2026-12-26",
+    "level": "green",
     "workouts": [
       {
-        "code": "rest",
-        "label": "REST",
-        "name": "휴식",
-        "detail": "",
-        "distance_km": null,
+        "code": "run",
+        "label": "RUN",
+        "name": "하프 기록 측정 (냥코치)",
+        "detail": "22.6KM",
+        "distance_km": 22.6,
         "duration_min": null,
         "pace": null,
         "description": "",
-        "sport": "",
+        "sport": "running",
         "done": false,
-        "source": ""
+        "source": "garmin_calendar"
       }
     ],
-    "kind": "휴식",
-    "kind_code": "rest",
-    "label": "REST",
-    "detail": "",
-    "distance_km": null,
+    "kind": "하프 기록 측정 (냥코치)",
+    "kind_code": "run",
+    "label": "RUN",
+    "detail": "22.6KM",
+    "distance_km": 22.6,
     "pace": null,
     "duration_min": null
   },
