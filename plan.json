@@ -1,17 +1,17 @@
 {
-  "generated_for": "2026-12-26",
+  "generated_for": "2026-12-27",
   "today": {
-    "date": "2026-12-26",
-    "weekday": "토",
-    "kind": "기록 측정",
-    "kind_code": "check",
-    "distance_km": 22.6,
-    "pace": "4:58",
-    "duration_min": 112,
+    "date": "2026-12-27",
+    "weekday": "일",
+    "kind": "휴식",
+    "kind_code": "rest",
+    "distance_km": 0.0,
+    "pace": null,
+    "duration_min": null,
     "level": "green",
     "level_label": "초록",
     "reasons": [
-      "수면 5.7시간 · 안정시 심박 57 · 준비도 64"
+      "준비도 61"
     ],
     "garmin_note": null,
     "done_km": 0,
@@ -19,32 +19,32 @@
     "strides": 0
   },
   "week": {
-    "start": "2026-12-20",
+    "start": "2026-12-27",
     "first_day": {
       "first_weekday": "일",
       "source": "가민 설정",
-      "read_at": "2026-12-26"
+      "read_at": "2026-12-27"
     },
-    "planned_km": 28.6,
-    "done_km": 12.9,
+    "planned_km": 3.5,
+    "done_km": 0,
     "days": [
       {
-        "date": "2026-12-20",
+        "date": "2026-12-27",
         "weekday": "일",
-        "kind": "편한 조깅",
-        "kind_code": "easy",
-        "distance_km": 1.5,
-        "pace": "5:36",
+        "kind": "휴식",
+        "kind_code": "rest",
+        "distance_km": 0.0,
+        "pace": null,
         "strides": 0,
-        "is_today": false,
+        "is_today": true,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
-        "fixed": true,
+        "fixed": false,
         "recomputed": false
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-28",
         "weekday": "월",
         "kind": "휴식",
         "kind_code": "rest",
@@ -53,80 +53,80 @@
         "strides": 0,
         "is_today": false,
         "done": false,
-        "actual_km": 4.01,
-        "actual_min": 24,
-        "fixed": true,
+        "actual_km": 0,
+        "actual_min": 0,
+        "fixed": false,
         "recomputed": false
       },
       {
-        "date": "2026-12-22",
+        "date": "2026-12-29",
         "weekday": "화",
-        "kind": "마라톤 페이스",
-        "kind_code": "marathon",
-        "distance_km": 1.5,
-        "pace": "5:02",
+        "kind": "편한 조깅",
+        "kind_code": "easy",
+        "distance_km": 0.7,
+        "pace": "5:36",
         "strides": 0,
         "is_today": false,
-        "done": true,
-        "actual_km": 4.58,
-        "actual_min": 30,
-        "fixed": true,
+        "done": false,
+        "actual_km": 0,
+        "actual_min": 0,
+        "fixed": false,
         "recomputed": false
       },
       {
-        "date": "2026-12-23",
+        "date": "2026-12-30",
         "weekday": "수",
         "kind": "편한 조깅",
         "kind_code": "easy",
-        "distance_km": 1.5,
+        "distance_km": 0.7,
         "pace": "5:36",
         "strides": 0,
         "is_today": false,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
-        "fixed": true,
+        "fixed": false,
         "recomputed": false
       },
       {
-        "date": "2026-12-24",
+        "date": "2026-12-31",
         "weekday": "목",
         "kind": "편한 조깅",
         "kind_code": "easy",
-        "distance_km": 1.5,
+        "distance_km": 0.7,
         "pace": "5:36",
         "strides": 0,
         "is_today": false,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
-        "fixed": true,
+        "fixed": false,
         "recomputed": false
       },
       {
-        "date": "2026-12-25",
+        "date": "2027-01-01",
         "weekday": "금",
-        "kind": "휴식",
-        "kind_code": "rest",
+        "kind": "근력",
+        "kind_code": "strength",
         "distance_km": 0.0,
         "pace": null,
         "strides": 0,
         "is_today": false,
         "done": false,
-        "actual_km": 4.31,
-        "actual_min": 27,
-        "fixed": true,
+        "actual_km": 0,
+        "actual_min": 0,
+        "fixed": false,
         "recomputed": false
       },
       {
-        "date": "2026-12-26",
+        "date": "2027-01-02",
         "weekday": "토",
-        "kind": "기록 측정",
-        "kind_code": "check",
-        "distance_km": 22.6,
-        "pace": "4:58",
+        "kind": "편한 조깅",
+        "kind_code": "easy",
+        "distance_km": 1.4,
+        "pace": "5:36",
         "strides": 0,
-        "is_today": true,
+        "is_today": false,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
@@ -134,7 +134,7 @@
         "recomputed": false
       }
     ],
-    "actual_min": 81
+    "actual_min": 0
   },
   "goal": {
     "distance_km": 10.0,
@@ -146,12 +146,6 @@
     "note": "대회·기록 측정이 3번 모이고 8주 넘게 쌓이면 도달 시점을 계산합니다. 현재 2번."
   },
   "history": [
-    {
-      "start": "2026-11-01",
-      "km": 23.6,
-      "runs": 3,
-      "avg_pace": "5:30"
-    },
     {
       "start": "2026-11-08",
       "km": 4.8,
@@ -193,32 +187,15 @@
       "km": 12.9,
       "runs": 3,
       "avg_pace": "6:19"
+    },
+    {
+      "start": "2026-12-27",
+      "km": 0,
+      "runs": 0,
+      "avg_pace": null
     }
   ],
-  "race_strategy": {
-    "date": "2026-12-26",
-    "days_left": 0,
-    "distance_km": 21.0975,
-    "target": "1:44:47",
-    "predicted": "1:46:53",
-    "predicted_is_default": false,
-    "gap_sec": 126,
-    "goal_pace": "4:58",
-    "first_half_km": 10.54875,
-    "first_half_pace": [
-      "5:00",
-      "5:03"
-    ],
-    "second_half_pace": [
-      "4:53",
-      "4:58"
-    ],
-    "first_km_floor": "4:53",
-    "half_split": "52:55",
-    "plan_b_pace": "5:04",
-    "kind": "check",
-    "name": "하프 기록 측정"
-  },
+  "race_strategy": null,
   "long_goal": {
     "name": "하프마라톤",
     "distance_km": 21.0975,
@@ -229,10 +206,10 @@
     "longest_share": 0.48
   },
   "garmin_prediction": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "5k": "21:56",
-    "10k": "45:58",
-    "half": "1:48:38"
+    "10k": "46:00",
+    "half": "1:48:47"
   },
   "strength": {
     "rounds": 3,
@@ -287,8 +264,8 @@
     ]
   },
   "watch_sync": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "status": "applied",
-    "changes": 1
+    "changes": 8
   }
 }
