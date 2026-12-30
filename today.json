@@ -1,10 +1,10 @@
 {
-  "generated_for": "2026-12-29",
+  "generated_for": "2026-12-30",
   "source": "garmin_calendar",
   "plan_name": "",
   "today": {
-    "date": "2026-12-29",
-    "level": "green",
+    "date": "2026-12-30",
+    "level": "yellow",
     "workouts": [
       {
         "code": "base",
@@ -110,9 +110,9 @@
         {
           "code": "base",
           "label": "BASE RUN",
-          "name": "편한 달리기 0.8킬로 (냥코치)",
-          "detail": "0.8KM",
-          "distance_km": 0.8,
+          "name": "편한 달리기 0.7킬로 (냥코치)",
+          "detail": "0.7KM",
+          "distance_km": 0.7,
           "duration_min": null,
           "done": false,
           "source": "garmin_calendar"
@@ -140,9 +140,9 @@
         {
           "code": "base",
           "label": "BASE RUN",
-          "name": "편한 달리기 0.8킬로 (냥코치)",
-          "detail": "0.8KM",
-          "distance_km": 0.8,
+          "name": "편한 달리기 0.7킬로 (냥코치)",
+          "detail": "0.7KM",
+          "distance_km": 0.7,
           "duration_min": null,
           "done": false,
           "source": "garmin_calendar"
