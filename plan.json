@@ -1,17 +1,17 @@
 {
-  "generated_for": "2026-12-31",
+  "generated_for": "2027-01-01",
   "today": {
-    "date": "2026-12-31",
-    "weekday": "목",
-    "kind": "편한 조깅",
-    "kind_code": "easy",
-    "distance_km": 0.7,
-    "pace": "5:36",
-    "duration_min": 4,
+    "date": "2027-01-01",
+    "weekday": "금",
+    "kind": "근력",
+    "kind_code": "strength",
+    "distance_km": 0.0,
+    "pace": null,
+    "duration_min": null,
     "level": "green",
     "level_label": "초록",
     "reasons": [
-      "준비도 64"
+      "오늘 지표 없음 — 판정 없이 예정대로"
     ],
     "garmin_note": null,
     "done_km": 0,
@@ -23,7 +23,7 @@
     "first_day": {
       "first_weekday": "일",
       "source": "가민 설정",
-      "read_at": "2026-12-31"
+      "read_at": "2027-01-01"
     },
     "planned_km": 3.5,
     "done_km": 0,
@@ -96,11 +96,11 @@
         "distance_km": 0.7,
         "pace": "5:36",
         "strides": 0,
-        "is_today": true,
+        "is_today": false,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
-        "fixed": false,
+        "fixed": true,
         "recomputed": false
       },
       {
@@ -111,7 +111,7 @@
         "distance_km": 0.0,
         "pace": null,
         "strides": 0,
-        "is_today": false,
+        "is_today": true,
         "done": false,
         "actual_km": 0,
         "actual_min": 0,
@@ -264,8 +264,8 @@
     ]
   },
   "watch_sync": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "status": "applied",
-    "changes": 2
+    "changes": 1
   }
 }
