@@ -1,10 +1,10 @@
 {
-  "generated_for": "2026-12-30",
+  "generated_for": "2026-12-31",
   "source": "garmin_calendar",
   "plan_name": "",
   "today": {
-    "date": "2026-12-30",
-    "level": "yellow",
+    "date": "2026-12-31",
+    "level": "green",
     "workouts": [
       {
         "code": "base",
@@ -185,9 +185,9 @@
         {
           "code": "long",
           "label": "LONG RUN",
-          "name": "장거리 1.6킬로 (냥코치)",
-          "detail": "1.6KM",
-          "distance_km": 1.6,
+          "name": "장거리 1.5킬로 (냥코치)",
+          "detail": "1.5KM",
+          "distance_km": 1.5,
           "duration_min": null,
           "done": false,
           "source": "garmin_calendar"
